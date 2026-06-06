@@ -1,0 +1,6 @@
+{
+  "name": "AI Trivia Host",
+  "description": "An interactive trivia game featuring a dynamic, user-chosen AI host personality powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
